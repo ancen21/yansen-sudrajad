@@ -42,10 +42,8 @@ def main():
         result = multiply(num1, num2)
     elif choice == '4':
         try:
-            result = divide(num1, num2)
-        except ValueError as e:
-            print(e)
-            return
+            result = divide(num1, num2)git add .
+git commit -m "Initial commit"
 
     print(f"Result: {result}")
 
